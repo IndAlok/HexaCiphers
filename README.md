@@ -104,22 +104,24 @@ HexaCiphers/
 ├── frontend/
 │   ├── src/
 │   │   ├── components/
-│   │   │   ├── Navbar.js         # Top navigation with theme toggle
-│   │   │   └── Sidebar.js        # Main navigation drawer
+│   │   │   ├── Navbar.jsx        # Top navigation with theme toggle
+│   │   │   └── Sidebar.jsx       # Main navigation drawer
 │   │   ├── pages/
-│   │   │   ├── Dashboard.js      # Overview & quick analysis
-│   │   │   ├── UserAnalysis.js   # User profiling interface
-│   │   │   ├── ThreadAnalysis.js # Thread analysis interface
-│   │   │   ├── CampaignAnalysis.js
-│   │   │   ├── URLAnalysis.js    # Tweet analysis interface
-│   │   │   ├── Analytics.js      # System statistics
-│   │   │   └── Settings.js       # Configuration panel
+│   │   │   ├── Dashboard.jsx     # Overview & quick analysis
+│   │   │   ├── UserAnalysis.jsx  # User profiling interface
+│   │   │   ├── ThreadAnalysis.jsx # Thread analysis interface
+│   │   │   ├── CampaignAnalysis.jsx
+│   │   │   ├── URLAnalysis.jsx   # Tweet analysis interface
+│   │   │   ├── Analytics.jsx     # System statistics
+│   │   │   └── Settings.jsx      # Configuration panel
 │   │   ├── theme.js              # Material UI theme configuration
-│   │   ├── ThemeContext.js       # Theme state management
-│   │   └── App.js                # Root component
+│   │   ├── ThemeContext.jsx      # Theme state management
+│   │   └── App.jsx               # Root component
 │   ├── public/
 │   │   ├── favicon.ico
 │   │   └── manifest.json
+│   ├── index.html
+│   ├── vite.config.mjs
 │   └── package.json
 ├── vercel.json                   # Deployment configuration
 ├── .env.example                  # Environment variable template
@@ -131,7 +133,7 @@ HexaCiphers/
 ## Installation & Setup
 
 ### Prerequisites
-- Node.js 18 or higher
+- Node.js 20.19 or higher
 - Python 3.12 or higher
 - Git
 
